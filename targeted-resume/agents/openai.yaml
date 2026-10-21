@@ -1,0 +1,6 @@
+interface:
+  display_name: "Targeted Resume & Research CV"
+  short_description: "Route company resumes and research CVs by audience"
+  default_prompt: "Use $targeted-resume to identify my application purpose, select the company or research CV workflow, and prepare an evidence-based document with verified layout."
+policy:
+  allow_implicit_invocation: true

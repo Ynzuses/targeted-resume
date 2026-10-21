@@ -1,0 +1,2 @@
+# Receiver regression environment; dependencies are installed separately.
+PyMuPDF==1.28.0

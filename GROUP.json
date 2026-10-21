@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "id": "targeted-resume",
+  "version": "1.0.0",
+  "skills": [
+    "targeted-resume"
+  ],
+  "optional_groups": [
+    "office-authoring-suite",
+    "voice-preserving-writing"
+  ],
+  "required_member_dependencies": {},
+  "license": "Apache-2.0",
+  "owner": "Ynzuses"
+}
