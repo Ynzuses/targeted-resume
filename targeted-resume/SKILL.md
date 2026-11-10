@@ -3,7 +3,7 @@ name: targeted-resume
 description: Create or revise evidence-based resumes and CVs by first identifying their purpose, then selecting the company recruitment or professor/laboratory research workflow. Use for internships, graduate roles, talent registrations, research assistant positions, direct PI outreach, and early-career academic CVs, including document layout, translation, PDF delivery, and submission-state tracking.
 license: Apache-2.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Targeted resumes and research CVs
