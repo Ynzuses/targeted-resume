@@ -1,14 +1,14 @@
-# v1.0.1 — Targeted Resume
+# v1.0.2 — Targeted Resume
 
 Evidence-based company resumes and research CVs selected by intended reader, contribution evidence and application requirements.
 
-This documentation patch extends the installation and invocation guidance from Codex to Claude Code. Member instructions, scripts, tests, templates and schemas are unchanged from v1.0.0 apart from the version metadata, and v1.0.0 remains available at its own tag.
+This patch makes the member open its final report with anything still unresolved. Scripts, templates and schemas are unchanged from v1.0.1, and v1.0.1 remains available at its own tag.
 
 ## What changed
 
-- The README and the [installation guide](INSTALL.md) give the Claude Code command (`--agent claude-code`) next to the Codex one and explain how each host invokes a Skill.
-- The discovery check in the installation guide covers Claude Code.
-- Fixed-tag links, the product tag and asset names now refer to v1.0.1.
+- **Gaps first.** `targeted-resume` opens the final report with material limitations, missing facts or evidence and decisions you must make, such as an unconfirmed claim or approval to send, before describing the deliverables.
+- The [installation guide](INSTALL.md#optional-a-reporting-rule-for-every-task) shows how to add the same reporting rule to your agent's user-level instructions, so tasks that load no Skill follow it too.
+- Fixed-tag links, the product tag and asset names now refer to v1.0.2.
 
 ## Included in this release
 
@@ -19,8 +19,8 @@ Install members by task; other groups are optional companions. Text planning nee
 ## Install or update
 
 ```sh
-npx skills@1.7.4 add https://github.com/Ynzuses/targeted-resume/tree/v1.0.1 --skill "*" --agent codex
-npx skills@1.7.4 add https://github.com/Ynzuses/targeted-resume/tree/v1.0.1 --skill "*" --agent claude-code
+npx skills@1.7.4 add https://github.com/Ynzuses/targeted-resume/tree/v1.0.2 --skill "*" --agent codex
+npx skills@1.7.4 add https://github.com/Ynzuses/targeted-resume/tree/v1.0.2 --skill "*" --agent claude-code
 ```
 
 Project scope is the default. Add `--global` for user-wide use or select one member with `--skill <skill-name>`. Replace complete member directories; upgrading does not remove old copies, install companion groups or change local settings. See [MIGRATION.md](MIGRATION.md) and the [installation guide](INSTALL.md).
@@ -33,7 +33,7 @@ For this patch the source and an independent candidate copy were re-run with the
 
 ## Downloads and checksums
 
-Custom assets: `targeted-resume-1.0.1.zip` and `targeted-resume-1.0.1.zip.sha256`. The extracted ZIP contains per-file `SHA256SUMS` and `RELEASE_MANIFEST.json`. GitHub's automatic Source code archives come from the tagged tree and have different packaging bytes and generated inventories.
+Custom assets: `targeted-resume-1.0.2.zip` and `targeted-resume-1.0.2.zip.sha256`. The extracted ZIP contains per-file `SHA256SUMS` and `RELEASE_MANIFEST.json`. GitHub's automatic Source code archives come from the tagged tree and have different packaging bytes and generated inventories.
 
 Use `Get-FileHash <zip-path> -Algorithm SHA256` on Windows, `shasum -a 256 <zip-path>` on macOS, or `sha256sum <zip-path>` on Linux, then compare the companion checksum. Signatures, platform listings, and native application acceptance are reported only when actually completed.
 

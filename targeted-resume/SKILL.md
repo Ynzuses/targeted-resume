@@ -3,7 +3,7 @@ name: targeted-resume
 description: Create or revise evidence-based resumes and CVs by first identifying their purpose, then selecting the company recruitment or professor/laboratory research workflow. Use for internships, graduate roles, talent registrations, research assistant positions, direct PI outreach, and early-career academic CVs, including document layout, translation, PDF delivery, and submission-state tracking.
 license: Apache-2.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
 ---
 
 # Targeted resumes and research CVs
@@ -51,6 +51,6 @@ These are examples, not universal upload limits. Geometry thresholds are review 
 
 ## 5. Deliver and preserve state
 
-Deliver only the requested formats and explain material limitations. When editable approval and an attachment are required, provide the editable master and a verified PDF with a concise recipient-appropriate filename. Keep internal notes outside the submitted CV.
+Deliver only the requested formats. Open the final report with material limitations, missing facts or evidence, and any decision the user must make (for example an unconfirmed claim or approval to send), before describing the deliverables. When editable approval and an attachment are required, provide the editable master and a verified PDF with a concise recipient-appropriate filename. Keep internal notes outside the submitted CV.
 
 Follow [application state](references/application-state.md) when an application/contact record changes. Freeze sent artifacts by filename and hash; later feedback creates a new revision. Update workspace status, indexes and history under its memory/Git rules. Do not submit or contact anyone unless explicitly authorized.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 - 2026-12-14
+
+Final reports now open with what is still unresolved: material limitations, missing facts or evidence and decisions the user must make come before the deliverables. The installation guide shows how to add the same rule to an agent's user-level instructions. No script, template or schema changed.
+
 ## 1.0.1 - 2026-11-11
 
 Documentation patch: installation and invocation guidance now covers Claude Code (`--agent claude-code`, invocation by name) alongside Codex, and fixed-tag links, the installer pin and asset names refer to v1.0.1. No member instruction, script, test, template or schema changes beyond the version metadata.
